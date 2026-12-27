@@ -31,5 +31,6 @@ for i in range(n):
     num.append(a)
 Bubble_Sort(num)
 print("Sorted Array:",num)
+
 target = int(input("Enter element to search: "))
 print("Position:",Binary_Search(num,target))
