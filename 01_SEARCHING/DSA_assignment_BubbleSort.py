@@ -30,6 +30,7 @@ for i in range(n):
     a = int(input("Enter element: "))
     num.append(a)
 Bubble_Sort(num)
+
 print("Sorted Array:",num)
 
 target = int(input("Enter element to search: "))
