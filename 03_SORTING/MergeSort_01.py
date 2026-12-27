@@ -16,7 +16,7 @@ def merge_sort(arr):#creates a function.
         else:
             arr[k] = right[j]
             j = j+1
-    k = k+1
+        k = k+1
     while i < len(left):
         arr[k] = left[i]
         i += 1
