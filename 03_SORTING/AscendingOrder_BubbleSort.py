@@ -6,6 +6,7 @@ def bubble_sort(arr):
                 arr[j],arr[j+1] = arr[j+1],arr[j]
     return arr
 
+
 n = int(input("enter the no. of elements: "))
 arr = []
 
@@ -13,3 +14,4 @@ for i in range(n):
     num = int(input("enter the element: "))
     arr.append(num)
 print("Ascending order: ",bubble_sort(arr))
+
