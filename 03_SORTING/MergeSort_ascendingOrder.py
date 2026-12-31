@@ -30,7 +30,6 @@ def merge_sort(arr):
     return arr
 
 n=int(input("enter the no. elements: "))
-
 arr=[]
 for i in range(n):
     num=int(input("enter the element: "))
